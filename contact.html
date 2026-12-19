@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Open Shelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main class="page-wrap narrow">
+        <div class="page-intro"><span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
+            <h1>Let's talk books.</h1>
+            <p>Have a question, suggestion or a title you would love to see on Open Shelf? Send us a message.</p>
+        </div>
+        <form class="form-card" id="contact-form"><label>Your name<input required name="name"
+                    placeholder="Enter your name"></label><label>Email address<input required type="email" name="email"
+                    placeholder="you@example.com"></label><label>Subject<input required name="subject"
+                    placeholder="How can we help?"></label><label>Message<textarea required name="message" rows="5"
+                    placeholder="Write your message…"></textarea></label><button class="btn btn-primary"
+                type="submit">Send message</button>
+            <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+        </form>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

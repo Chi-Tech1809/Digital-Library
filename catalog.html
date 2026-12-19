@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore the Library | Open Shelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main class="page-wrap">
+        <div class="page-intro"><span class="eyebrow">THE COLLECTION</span>
+            <h1>Explore the library.</h1>
+            <p>Browse stories, knowledge and fresh ideas. Search by title or author, or choose a category to narrow your
+                discovery.</p>
+        </div>
+        <div class="catalog-tools"><input id="book-search" type="search"
+                placeholder="Search titles, authors or keywords…" aria-label="Search books"><select
+                id="category-filter">
+                <option value="All">All categories</option>
+                <option>Literature</option>
+                <option>Personal Growth</option>
+                <option>Romance</option>
+                <option>Adventure</option>
+                <option>Education</option>
+                <option>Faith</option>
+            </select><select id="sort-books">
+                <option value="title">Sort: A–Z</option>
+                <option value="popular">Most popular</option>
+            </select></div>
+        <p class="results-count" id="results-count"></p>
+        <div class="book-grid" id="catalog-books"></div>
+        <div class="empty-state hidden" id="no-results">No books matched your search. Try another title or category.
+        </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

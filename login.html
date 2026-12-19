@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Open Shelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="nav" href="index.html" style="background: seagreen; color:black; padding: 5px; margin:auto;">Back</a>
+    <main class="page-wrap narrow">
+        <div class="page-intro centered"><span class="eyebrow">WELCOME BACK</span>
+            <h1>Your shelf awaits.</h1>
+            <p>Sign in to view your saved books and reading list.</p>
+        </div>
+        <form class="form-card" id="login-form"><label>Email address<input type="email" name="email" required
+                    placeholder="you@example.com"></label><label>Password<input type="password" name="password" required
+                    minlength="6" placeholder="At least 6 characters"></label><button class="btn btn-primary full"
+                type="submit">Sign in</button>
+            <p class="form-feedback" id="login-feedback" aria-live="polite"></p>
+            <p class="form-foot">New to Open Shelf? <a href="register.html">Create an account</a></p>
+            <p class="tiny-note">Demo mode: account details are stored only in this browser. Connect Supabase before
+                using real accounts.</p>
+        </form>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

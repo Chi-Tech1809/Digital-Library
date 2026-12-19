@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shelf | Open Shelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main class="page-wrap">
+        <div class="page-intro"><span class="eyebrow">YOUR PERSONAL SPACE</span>
+            <h1>My reading shelf.</h1>
+            <p id="dashboard-welcome">Your saved books will appear here.</p>
+        </div>
+        <div class="dashboard-top">
+            <div class="stat-card"><span>SAVED BOOKS</span><strong id="saved-count">0</strong></div>
+            <div class="stat-card"><span>READING STATUS</span><strong>At your pace</strong></div><a
+                class="btn btn-primary" href="catalog.html">Find a new book</a>
+        </div>
+        <h2 class="subheading">Your saved titles</h2>
+        <div class="book-grid" id="saved-books"></div>
+        <div class="empty-state" id="saved-empty">Your shelf is waiting. Save a book from the library and it will appear
+            here.</div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
